@@ -1,0 +1,29 @@
+trip_id,date,trip_time,origin,destination,distance_km,duration_min,fare_ngn,payment_type,status
+TF001,2025-03-01,06:45,Bompai,Sabuwar Kofa,5.2,18,700,cash,completed
+TF002,2025-03-01,07:10,Hotoro,Fagge,6.8,22,900,transfer,completed
+TF003,2025-03-01,08:05,Yankaba,Nasarawa,4.1,16,600,cash,completed
+TF004,2025-03-01,09:20,Tarauni,BUK New Site,8.4,28,1200,transfer,completed
+TF005,2025-03-01,12:15,Fagge,Kofar Ruwa,3.6,12,500,cash,completed
+TF006,2025-03-01,14:40,Sharada,Kurna,7.9,25,1100,card,completed
+TF007,2025-03-01,17:35,Nasarawa,Hotoro,5.5,21,850,cash,completed
+TF008,2025-03-01,18:10,BUK New Site,Wudil Road,9.1,31,1400,transfer,completed
+TF009,2025-03-02,06:55,Hotoro,Fagge,6.9,24,950,cash,completed
+TF010,2025-03-02,08:25,Bompai,Sabuwar Kofa,5.1,17,720,transfer,completed
+TF011,2025-03-02,10:05,Yankaba,Nasarawa,4.3,15,620,cash,completed
+TF012,2025-03-02,13:30,Tarauni,BUK New Site,8.0,27,1180,card,completed
+TF013,2025-03-02,16:10,Fagge,Kofar Ruwa,3.7,14,520,cash,completed
+TF014,2025-03-02,18:45,Sharada,Kurna,8.2,26,1120,transfer,completed
+TF015,2025-03-03,07:20,Nasarawa,Hotoro,5.4,20,820,cash,completed
+TF016,2025-03-03,11:15,BUK New Site,Wudil Road,9.3,32,1450,transfer,completed
+TF017,2025-03-03,15:00,Hotoro,Fagge,6.7,23,910,card,completed
+TF018,2025-03-03,19:10,Bompai,Sabuwar Kofa,5.0,18,710,cash,completed
+TF019,2025-03-04,08:40,Tarauni,BUK New Site,8.1,29,1250,cash,completed
+TF020,2025-03-04,17:05,Yankaba,Nasarawa,4.0,15,610,transfer,completed
+TF021,2025-03-04,21:30,Fagge,Kofar Ruwa,3.5,13,510,cash,completed
+TF022,2025-03-04,22:00,Sharada,Kurna,8.0,24,1090,card,completed
+TF023,2025-03-05,07:50,Hotoro,Fagge,6.8,22,0,cash,completed
+TF024,2025-03-05,09:10,BUK New Site,Wudil Road,9.0,250,1500,transfer,completed
+TF025,2025-03-05,12:35,Nasarawa,Hotoro,5.6,21,,cash,completed
+TF026,2025-03-05,18:20,Bompai,Sabuwar Kofa,5.3,19,-50,transfer,completed
+TF027,2025-03-05,16:45,Fagge,Kofar Ruwa,3.8,14,530,cash,cancelled
+TF028,2025-03-05,07:05,Sharada,Kurna,8.1,25,1110,cash,completed
